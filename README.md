@@ -1,4 +1,4 @@
-# Analog-Audio-Amplifier-LED-Visualizer
+# Fully analog audio amplifier and signal visualizer.
 Microcontroller-free analog audio amplifier with an 8-stage LED signal visualizer using operational amplifiers and NI Multisim.
 # Microcontroller-Free Analog Audio Amplifier & 8-Stage LED Signal Visualizer
 
