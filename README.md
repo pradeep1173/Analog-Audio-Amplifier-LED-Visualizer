@@ -3,7 +3,7 @@ Microcontroller-free analog audio amplifier with an 8-stage LED signal visualize
 # Microcontroller-Free Analog Audio Amplifier & 8-Stage LED Signal Visualizer
 
 ## Overview
-A fully analog audio amplification and signal visualization system developed as a second-year ECE team project at NIT Rourkela.
+A fully analog audio amplification and signal visualization system.
 
 ## Features
 - Microcontroller-free circuit architecture
@@ -31,6 +31,3 @@ Audio Input → Amplification → Envelope Detection → Comparator Network → 
 
 ## Contribution
 Contributed to technical documentation and presentation, covering circuit architecture, working principles, and simulation results.
-
-## Acknowledgements
-Developed collaboratively as a second-year team project at NIT Rourkela.
